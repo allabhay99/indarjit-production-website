@@ -1,0 +1,167 @@
+{
+  "gallery": [
+    {
+      "id": "1",
+      "title": "Royal South Indian Wedding Canopy",
+      "category": "Weddings",
+      "imageUrl": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1200",
+      "description": "Exquisite South Indian wedding mandap at a majestic heritage venue in Karnataka, styled with dense marigold hangings, jasmine drapes, and antique brass lamps.",
+      "videoUrl": "https://www.youtube.com/watch?v=5-8W4gK9Ssc"
+    },
+    {
+      "id": "2",
+      "title": "Elite Corporate Awards Celebration",
+      "category": "Corporate Events",
+      "imageUrl": "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&q=80&w=1200",
+      "description": "Sophisticated corporate awards night in a palace-style ballroom, combining high-end AV technology with elegant royal banquet tables."
+    },
+    {
+      "id": "3",
+      "title": "BMC 20-Year Alumni Reunion",
+      "category": "Alumni Reunions",
+      "imageUrl": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&q=80&w=1200",
+      "description": "A magnificent nostalgia celebration coordinating more than 100 doctor alumni in a warm, royal candlelit ballroom in Mysuru."
+    },
+    {
+      "id": "4",
+      "title": "Classical Heritage Cultural Fest",
+      "category": "Cultural Events",
+      "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&q=80&w=1200",
+      "description": "Spectacular performance arena decorated with heavy royal silks, intricate golden wood carvings, and beautiful glowing brass deepas."
+    },
+    {
+      "id": "5",
+      "title": "Intimate Canopy Anniversary Feast",
+      "category": "Private Celebrations",
+      "imageUrl": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&q=80&w=1200",
+      "description": "Bespoke milestone private anniversary styled with fresh red roses, glass chandeliers, and customized warm ambient lighting."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "1",
+      "stars": 5,
+      "author": "Manu Shashank",
+      "event": "Bangalore Medical College 20-Year Reunion",
+      "text": "Shashanth and his team did a fantastic job managing a 20 year reunion for us. It was a herculean task to connect to 100+ alumni and their needs. This was a group of senior doctors from Bangalore Medical College and Research Institute. They were solely responsible for making this event a celebration. He and his team were always there for us for anything and needed no oversight. We definitely recommend them for their professionalism! Kudos to the team!"
+    },
+    {
+      "id": "2",
+      "stars": 5,
+      "author": "Veni Nekkilady",
+      "event": "MBBS Batch Alumni Reunion",
+      "text": "It was a wonderful MBBS batch reunion, special thanks to Mr. Shashi and team for making it so memorable for us. Planning was well done, excellent coordination and the team was as energetic as us. Thanks a lot and I highly recommend them."
+    },
+    {
+      "id": "3",
+      "stars": 5,
+      "author": "HARSHITHA RAMESH",
+      "event": "Bespoke Royal Celebrations",
+      "text": "Just amazing team, most trusted event planners thank you so much for making our day so special."
+    },
+    {
+      "id": "4",
+      "stars": 5,
+      "author": "Manukumar S",
+      "event": "Mysuru Landmark Event",
+      "text": "Most trusted event planners in Mysuru, my past event is so memorable, thank you for your unique planning, all the best for your next events!"
+    },
+    {
+      "id": "5",
+      "stars": 5,
+      "author": "Bindu JS",
+      "event": "Bespoke Elegant Event",
+      "text": "Thank you. Best event planner we can trust them without any tension."
+    },
+    {
+      "id": "6",
+      "stars": 5,
+      "author": "Deekshith S R",
+      "event": "Full-Service Royal Gala",
+      "text": "Great team, good host. Catering, phototherapy, decoration all in one solution."
+    },
+    {
+      "id": "7",
+      "stars": 5,
+      "author": "Hitaishi H",
+      "event": "Private Milestone Event",
+      "text": "Very much satisfied with the work. Trustworthy team!!!"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "name": "Wedding Planning & Design",
+      "icon": "Heart",
+      "description": "Curating bespoke royal weddings, from traditional South Indian sacred rituals to majestic receptions.",
+      "features": [
+        "Traditional & Modern Theme Design",
+        "Exquisite Mandap Decor & Floristry",
+        "Hospitality & Guest Coordination",
+        "Premium Catering Coordination"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Corporate Galas & Launches",
+      "icon": "Briefcase",
+      "description": "Flawless corporate conferences, awards ceremonies, product launches, and brand activations.",
+      "features": [
+        "High-End Audio-Visual Systems",
+        "Stage Design & Custom Fabrication",
+        "Seamless Guest Hospitality",
+        "Frictionless Vendor Management"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Alumni Reunions",
+      "icon": "GraduationCap",
+      "description": "Reconnecting lives and preserving memories with expertly coordinated large-scale reunions.",
+      "features": [
+        "Comprehensive Alumni Coordination",
+        "Nostalgic Memorabilia Exhibits",
+        "Custom Interactive Live Streaming",
+        "Gala Dinner & Theme Curations"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Cultural Events & Festivals",
+      "icon": "Music",
+      "description": "Spectacular classical performances, art festivals, and traditional Kannada cultural celebrations.",
+      "features": [
+        "Traditional Palace-Style Decor",
+        "Professional Sound & Lighting",
+        "Artist Hospitality & Bookings",
+        "Complete Stage & Show Direction"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Private & Milestone Celebrations",
+      "icon": "Sparkles",
+      "description": "Bespoke milestone birthday parties, anniversaries, and intimate family gatherings.",
+      "features": [
+        "Bespoke Flower & Candle Styling",
+        "Custom Live Music & Entertainment",
+        "Elegant Gastronomy Coordination",
+        "Immersive Photo Backdrop Corners"
+      ]
+    }
+  ],
+  "inquiries": [],
+  "settings": {
+    "title": "Indrajith Productions",
+    "tagline": "Pure Passion",
+    "phone": "99648 76106",
+    "email": "indrajithproductions.mysuru@gmail.com",
+    "address": "Shri Raghvendra Nilaya, 1093/A, Hootagalli, Hutagalli, Karnataka 570018",
+    "instagram": "indrajith_productions",
+    "googleRating": "5.0",
+    "yearsExperience": "4+",
+    "eventsCompleted": "200+",
+    "heroTitle": "Every Moment Deserves to be Eternal",
+    "heroSubtitle": "Curating bespoke royal weddings, alumni reunions, and life's most unforgettable celebrations in Mysuru, Karnataka."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Indrajith Productions",
+  "description": "The official website for Indrajith Productions, a premium event management company in Mysuru, Karnataka, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

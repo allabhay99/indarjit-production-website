@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cinzel", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* Luxury Royal custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #07020d;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4af37/40;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent);
+  background-size: 200% 100%;
+}
+
+/* Traditional Heritage Textures */
+
+/* Mysuru Silk Texture: fine overlapping silk thread weave and a subtle gold zari trellis motif */
+.bg-mysuru-silk {
+  position: relative;
+  isolation: isolate;
+  background-image: 
+    linear-gradient(rgba(212, 175, 55, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 175, 55, 0.02) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+.bg-mysuru-silk::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.65;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M 0,40 L 40,0 L 80,40 L 40,80 Z' fill='none' stroke='%23d4af37' stroke-width='0.5' stroke-opacity='0.12'/%3E%3Cg transform='translate(40,40)' stroke='%23d4af37' stroke-opacity='0.16' fill='none' stroke-width='0.5'%3E%3Cpath d='M 0,-8 C 3,-4 3,4 0,8 C -3,4 -3,-4 0,-8 Z'/%3E%3Cpath d='M -8,0 C -4,3 4,3 8,0 C 4,-3 -4,-3 -8,0 Z'/%3E%3Ccircle cx='0' cy='0' r='1.5' fill='%23d4af37' fill-opacity='0.15'/%3E%3C/g%3E%3Ccircle cx='0' cy='40' r='1' fill='%23d4af37' fill-opacity='0.12'/%3E%3Ccircle cx='80' cy='40' r='1' fill='%23d4af37' fill-opacity='0.12'/%3E%3Ccircle cx='40' cy='0' r='1' fill='%23d4af37' fill-opacity='0.12'/%3E%3Ccircle cx='40' cy='80' r='1' fill='%23d4af37' fill-opacity='0.12'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  z-index: -1;
+}
+
+/* Handmade Paper Texture: organic high-quality fiber grain, natural speckling, and royal gold/crimson flecks */
+.bg-handmade-paper {
+  position: relative;
+  isolation: isolate;
+}
+
+.bg-handmade-paper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  z-index: -2;
+}
+
+.bg-handmade-paper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23d4af37' fill-opacity='0.5'%3E%3Cpath d='M10 15c1.5-1.5 3 0.8 1.5 2.2s-3-0.8-1.5-2.2zm45 35c0.8-2.2 3.8-0.8 2.2 1.5s-3.8 0.8-2.2-1.5zm30-20c1.5 1.5-0.8 3-2.2 1.5s0.8-3 2.2-1.5zm25 60c-1.5 0.8-2.2-1.5-0.8-2.2s2.2 1.5 0.8 2.2z'/%3E%3Cpath d='M5 80c2.2 0.8 0.8 3.8-1.5 2.2s-0.8-3.8 1.5-2.2zm85 25c0.8 1.5 3-0.8 1.5-2.2s-3 0.8-1.5 2.2z' fill='%238a1c14' fill-opacity='0.45'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  z-index: -1;
+}
